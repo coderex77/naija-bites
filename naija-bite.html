@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naija Bites</title>
+    <link rel="stylesheet" href="naija-bite.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h2 style="color: white;">Naija Bites</h2>
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button>Order Now</button>
+    </header>
+
+    <section class="hero">
+        <div style="max-width: 50%;">
+            <h1>Real Nigerian Food, Cooked Fresh.</h1>
+            <p style="color: white;">Jollof, Suya, Egusi And More. Order online or book a table.</p>
+            <button class="hero-btn1">View menu</button> <button class="hero-btn2">Book a table</button>
+        </div>
+        <div style="max-width: 50%;">
+            <div style="background-color: white;">
+                <div>
+                    <img src="download (1).jpg" alt="jollof" style="width: 400px; border: none; border-radius: 15px;">
+                </div>
+                <p style="color: red; font-size: larger;">02:14:36</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="featured">
+        <h3 style="margin-bottom: 30px; padding: 30px; font-size: larger;">Featured dishes</h3>
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; padding: 50px;">
+            <div class="crd">
+                <div>
+                    <img src="keesha-s-kitchen-woC24wGXsQ8-unsplash.jpg" alt="Jollof rice" style="width: 100%; height: 150px; ">
+                </div>
+                <div style="padding: 15px; height: 150px;">
+                    <h3>Jollof Rice</h3>
+                    <p style="margin-top: 10px;">Smoky party-style rice with tomato and pepper</p>
+                    <button>Add to order</button>
+                </div>
+            </div>
+
+            <div class="crd">
+                <div>
+                    <img src="fried-pork-with-dried-chili-salt-dark-background.jpg" alt="griled pork" style="width: 100%; height: 150px;">
+                </div>
+                <div style="padding: 15px; height: 150px;">
+                    <h3>Suya</h3>
+                    <p>Spiced grilled beef skewers with sliced onions</p>
+                    <button>Add to order</button>
+                </div>
+            </div>
+
+            <div class="crd">
+                <div>
+                    <img src="download.jpg" alt="egusi soup" style="width: 100%; height: 150px;">
+                </div>
+                <div style="padding: 15px; height: 150px;">
+                    <h3>Egusi soup</h3>
+                    <p>Mellon-seed soup with leafy green and swallow</p>
+                    <button>Add to order</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="crd-chef">
+            <div >
+                <img src="chef-cooking-kitchen-while-wearing-professional-attire.jpg" alt="" style="width: 300px; height: 200px; padding: 20px; border-radius: 10px;">
+            </div>
+            <div style="flex: 1;">
+                <h2 style="font-size: 2rem; margin-top: 0; margin-bottom: 15px;">Meet the chef</h2> 
+                <p>Rex cooks  the dishes this neighborhood grew up on</p> 
+                <p>This kichen is aimed at delivering delicious meal at the preference of consomer <br>
+            Following due hygine protocol to make sure you eat a healty meal</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="menu-sec">
+        <h2>Menu</h2>
+     
+        
+        <!-- Filter Buttons -->
+        <div class="menu-fil">
+            <button class="menu-btn">All</button>
+            <button class="menu-btn">Rice</button>
+            <button class="menu-btn">Soups</button>
+            <button class="menu-btn">Grills</button>
+            <button class="menu-btn">Snacks</button>
+        </div>
+     <div style="display: flex; align-items: flex-start; gap: 20px;">
+        <!-- Menu Items Grid -->
+        <div class="left">
+        <div class="menu-grid">
+            <!-- Item 1 -->
+            <div class="menu-crd">
+                <div>
+                    <img src="pexels-saizstudio-17952745.jpg" alt="jollof" style="width: 100%; height: 150px;">
+                </div>
+                <div style="padding: 15px; height: 150px;">
+                    <h3>Jollof Rice</h3>
+                    <p>Rice ₦10,000.00</p>
+                    <button class="menu-crd-btn">Add</button>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="menu-crd">
+                <div>
+                    <img src="pexels-bishop-tamrakar-2246201-3926124.jpg" alt="fried" style="width: 100%; height: 150px;">
+                </div>
+                <div style="padding: 15px; height: 150px;">
+                    <h3>Fried Rice</h3>
+                    <p>Rice ₦10,000.00</p>
+                    <button class="menu-crd-btn">Add</button>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="menu-crd">
+                <div>
+                    <img src="download.jpg" alt="Egusi" style="width: 100%; height: 150px;">
+                </div>
+                <div style="padding: 15px; height: 150px;">
+                    <h3>Egusi Soup</h3>
+                    <p>Soups ₦10,000.00</p>
+                    <button class="menu-crd-btn">Add</button>
+                </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="menu-crd">
+                <div>
+                    <img src="z-grills-australia-8MCmh2PO4zg-unsplash.jpg" alt="suya" style="width: 100%; height: 150px;">
+                </div>
+                <div style="padding: 15px; height: 150px;">
+                    <h3>Suya</h3>
+                    <p>Grills ₦10,000.00</p>
+                    <button class="menu-crd-btn">Add</button>
+                </div>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="menu-crd">
+                <div>
+                    <img src="pexels-phina-16048159.jpg" alt="moimoi" style="width: 100%; height: 150px;">
+                </div>
+                <div style="padding: 15px; height: 150px;">
+                    <h3>Moi Moi</h3>
+                    <p>Snacks ₦10,000.00</p>
+                    <button class="menu-crd-btn">Add</button>
+                </div>
+            </div>
+
+            <!-- Item 6 -->
+            <div class="menu-crd">
+                <div>
+                    <img src="keesha-s-kitchen-KM9s3CNUguc-unsplash.jpg" alt="Puff" style="width: 100%; height: 150px;">
+                </div>
+                <div style="padding: 15px; height: 150px;">
+                    <h3>Puff Puff</h3>
+                    <p>Snacks ₦10,000.00</p>
+                    <button class="menu-crd-btn">Add</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Price List Section -->
+        <div>
+            <h2>Price list</h2>
+            <table>
+                <tr style="background-color: #063822; color: white; text-align: left;">
+                    <th>Dish</th>
+                    <th>Category</th>
+                    <th>Price</th>
+                </tr>
+                    
+                <tr style="background-color: white;">
+                    <td>Jollof Rice</td>
+                    <td>Rice</td>
+                    <td>₦10,000.00</td>
+                </tr>
+
+                <tr style="background-color: white;">
+                    <td>Egusi Soup</td>
+                    <td>Soups</td>
+                    <td>₦10,000.00</td>
+                </tr>
+
+                <tr style="background-color: white;">
+                    <td>Suya</td>
+                    <td>Grills</td>
+                    <td>₦10,000.00</td>
+                </tr>
+            </table>
+        </div>  
+       </div>
+
+            <!-- RIGHT SIDE (Cart) -->
+         <div class="right">
+          <div class="carty">  
+            <h2>Your order</h2>
+            <div class="cart-item">
+                <span>Jollof Rice</span>
+            </div>
+            <div class="cart-item">
+                <span>Suya</span>
+            </div>
+            
+            <div class="cart-total">
+                <h3>Total</h3>
+            </div>
+            
+            <button class="checkout-btn">Checkout</button>
+          </div>  
+         </div>
+      </div>
+    </section>
+
+    <section>
+        <div class="left2">
+            <h2>Contact & reservations</h2>
+            <form>
+                <label for="Fullname">Full name</label>
+                <input type="text">
+
+                <label for="email">Email</label>
+                <input type="email">
+
+                <label for="date">Date</label>
+                <input type="date">
+
+                <label for="Guest">Guest</label>
+                <input type="text">
+
+                <label for="visit">Visit type</label>
+                <input type="radio">Dine-in
+                <input type="radio">Takeaway
+
+                <label for="note">Note</label>
+                <input type="text">
+
+                <input type="checkbox">Send me menu updates
+
+                <button>Send reservations</button>
+            </form>
+        </div>
+
+        <div class="right2">
+            <div>
+                <div>
+
+                </div>
+
+                <div>
+
+                </div>
+            </div>
+
+            <h3>Opening hours</h3>
+
+            <table>
+                <tr>
+                    <th>Day</th>
+                    <th>Hours</th>
+                </tr>
+
+                <tr>
+                    <td>Monday to Friday</td>
+                    <td>09:00am - 09:00pm</td>
+                </tr>
+
+                <tr>
+                    <td>Saturday and Sunday</td>
+                    <td>12:00pm - 09:00pm</td>
+                </tr>
+            </table>
+
+            <ul>
+                <h3>Why Choose Us</h3>
+                <li>Dine-in</li>
+                <li>Group reservation</li>
+                <li>Pre-order for event</li>
+            </ul>
+
+            <h3><B>FAQ</B></h3>
+            <p><b>Can i book for a large group?</b> <br>
+            Absolutely you can fucker.</p>
+
+            <p><b>Do you deliver?</b> <br>
+            Absolutelyyes, you can.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Naija Bites. All rights reserved</p> <p>naijabite@yahoo.com  tel: +144752514</p>
+    </footer>
+</body>
+</html>
